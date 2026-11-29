@@ -8,6 +8,14 @@
 **Live:** https://bayarsekali.indonesiacentral.cloudapp.azure.com
 **Network:** Solana devnet. Every payment uses test funds with no real value.
 
+## Built before and during the hackathon
+
+BayarSekali was started before the Dev3pack hackathon window, which the official FAQ allows, so this section states plainly what existed before the 27 November 2026 kickoff and what changed during the window.
+
+Before the hackathon: the human door (SOL payment carrying a reference key, on chain verification, one time download token), the x402 agent door with facilitator settlement on Solana devnet, the API gateway mode, the MCP agent buyer, judge mode, the public catalog listings, the automated test suite, and the Azure deployment behind HTTPS were built and verified live between 22 and 25 November 2026. Every commit in this repository predates the kickoff. The first real x402 settlement on this deployment is linked in the Proof section above.
+
+During the hackathon window, 27 to 29 November 2026: no application code changed after kickoff. The work in this window was the demo video, the submission materials, and this transparency section.
+
 ## For judges: try it in 30 seconds
 
 1. Open the live site and press **Let the AI agent buy it**. A demo agent with its own devnet USDC wallet asks for a product, receives an HTTP 402, checks its spending limits, signs, and gets the content once the payment settles on Solana. Every step streams to the page, with the Explorer link at the end. No wallet or install needed.
