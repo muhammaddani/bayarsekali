@@ -1,4 +1,5 @@
 # BayarSekali
+![BayarSekali logo](logo.png)
 
 [![tests](https://github.com/muhammaddani/bayarsekali/actions/workflows/ci.yml/badge.svg)](https://github.com/muhammaddani/bayarsekali/actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
